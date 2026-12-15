@@ -1,0 +1,5 @@
+methode,digit,score,decision,seuil
+perceptron,0,-0.584434,0,0
+widrow_hoff,0,0.008502,0,0.5
+perceptron,1,0.027245,1,0
+widrow_hoff,1,0.982119,1,0.5
