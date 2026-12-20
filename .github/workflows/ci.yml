@@ -5,8 +5,11 @@ permissions:
 jobs:
   tests:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: student-materials
     steps:
       - uses: actions/checkout@v6
-      - name: Run data and numerical tests
+      - name: Data, numerical and model tests (steps 1-3)
         run: python3 -m unittest discover -s tests -v
-      # Add YOUR model tests. Runner timings are not Raspberry Pi measurements.
+      # Runner timings are not Raspberry Pi measurements.
