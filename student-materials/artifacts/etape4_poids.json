@@ -1,0 +1,30 @@
+{
+  "etape4_seed42_eta0.01.bin": {
+    "seed": 42,
+    "eta": 0.01,
+    "selected_epoch": 5,
+    "sha256": "8c136a57079b4580aabbb1ac017c3f9b9eecaf71789b288063c0d3467097eaef",
+    "max_output_diff_after_float32_reload": 1.0646352799348335e-08
+  },
+  "etape4_seed42_eta0.3.bin": {
+    "seed": 42,
+    "eta": 0.3,
+    "selected_epoch": 5,
+    "sha256": "aba67dc9fee42e1e8155caa7e1e8f21fa2e08fd93a399f9f101dc2e23b352b01",
+    "max_output_diff_after_float32_reload": 1.294880791480324e-08
+  },
+  "etape4_seed43_eta0.3.bin": {
+    "seed": 43,
+    "eta": 0.3,
+    "selected_epoch": 5,
+    "sha256": "de238bc5e2647fcc2bffc65d9ed07be8434a4f679cea1bfbb6ea0c5627daf9e2",
+    "max_output_diff_after_float32_reload": 3.055526826001298e-08
+  },
+  "etape4_seed44_eta0.3.bin": {
+    "seed": 44,
+    "eta": 0.3,
+    "selected_epoch": 5,
+    "sha256": "6e9739279cda4b561dc573189a69e9dba7d20662c2884bdee2984a56b339cb54",
+    "max_output_diff_after_float32_reload": 3.5723509428375877e-09
+  }
+}
