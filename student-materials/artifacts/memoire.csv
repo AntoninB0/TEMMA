@@ -1,0 +1,23 @@
+element,calcul,valeur,unite,statut,hypothese
+W1,100 x 784,78400,paramètres,calculé,
+W2,10 x 100,1000,paramètres,calculé,
+Matrices W,W1 + W2,79400,paramètres,calculé,
+Biais b1 + b2,100 + 10,110,paramètres,calculé,
+Total paramètres,W + b,79510,paramètres,calculé,
+Tout en float32,79510 x 4,318040,octets,calculé,1 float32 = 4 octets
+Tout en int8 (hypothétique),79510 x 1,79510,octets,calculé,"cas théorique, non utilisé dans l'expérience"
+Matrices en int8,79400 x 1,79400,octets,calculé,payload des matrices quantifiées
+Biais restent en float32,110 x 4,440,octets,calculé,
+Échelle globale,1 x 4,4,octets,calculé,1 échelle float32 pour W1 et W2
+Échelles par couche,2 x 4,8,octets,calculé,1 échelle float32 par couche
+Total quantifié (échelle globale),matrices + biais + échelle,79844,octets,calculé,
+Total quantifié (échelles par couche),matrices + biais + échelles,79848,octets,calculé,
+Tampons d'inférence,(784+100+10) x 4,3576,octets,calculé,"entrées + activations cachées + sorties en float32 ; potentiel accumulé dans un scalaire ; pile, code, runtime et système en plus"
+SRAM RP2040,264 x 1024,270336,octets,calculé,"capacités RP2040 de la documentation (264 Kio SRAM, 2 Mio Flash), non mesurées"
+Flash RP2040,2 x 1024 x 1024,2097152,octets,calculé,"capacités RP2040 de la documentation (264 Kio SRAM, 2 Mio Flash), non mesurées"
+float32 en Flash : part de la Flash,318040 / 2097152,15.2,%,calculé,poids lus depuis la Flash ; tampons en RAM
+float32 en Flash : part de la SRAM (tampons),3576 / 270336,1.3,%,calculé,
+float32 copiés en RAM : part de la SRAM,(318040+3576) / 270336,119.0,%,calculé,> 100 % : ne tient pas en SRAM
+int8 en Flash : part de la Flash,79848 / 2097152,3.8,%,calculé,échelles par couche
+int8 copiés en RAM : part de la SRAM,(79848+3576) / 270336,30.9,%,calculé,"reste de la marge pour pile, code et runtime"
+Fichier de poids seed42.bin,taille lue sur le disque,318060,octets,mesuré,float32 + en-tête de 20 octets
