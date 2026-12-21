@@ -1,0 +1,97 @@
+{
+  "git_commit": "0cfad170e92ed9a49f987fe52dfe317fa9127cee",
+  "os": "Linux-7.0.0-48-generic-x86_64-inconnu-with-glibc2.43",
+  "machine": "x86_64",
+  "processor": "inconnu",
+  "cpu_load": [
+    1.70654296875,
+    1.41162109375,
+    0.98779296875
+  ],
+  "compiler": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "compile_command": [
+    "gcc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "/home/marjorie/Documents/CY-Tech/ING3/IA embarqu\u00e9e/TEMMA/TEMMA/student-materials/deployment/inference.c",
+    "-o",
+    "/tmp/tmp26101sbh/inference",
+    "-lm"
+  ],
+  "binary_sha256": "55b181ac9f13950c51aa412ac6f301acf290ca2f30375bc308c0c4d10d734356",
+  "data_images_sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+  "data_labels_sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+  "input_sha256": "d2aff756da9205dcd36c6f23fa6bc7bb119537350bbe101aa5506f0f54a1dd1b",
+  "weights_sha256": {
+    "42": {
+      "fp32": "aba67dc9fee42e1e8155caa7e1e8f21fa2e08fd93a399f9f101dc2e23b352b01",
+      "8_global": "13e93b402685c7234db4291a9b9c5268dedc2b4fd3e92f849b1cae1bad5100e8",
+      "8_layer": "99c6fa4ca2bc38e9b9cd4bb1e46d3cac45b6cdba57ea92ba260023c1b235488f",
+      "4_global": "b49a6679011e9556ed213628e78a46334ccdcc4fa3b45b578202f8bf253f4359",
+      "4_layer": "4e61137108754fc8215369ddc72449f0909ed8911805fd64d341bf9c5cd8a8dd",
+      "2_global": "61d1c3c93177ea703bd507a2549da1d0be2f4e7c6f4f9382a7d62e888bcc5948",
+      "2_layer": "d64ee631e63e0a55df408fc385017befaa704725f844c483b4027b43d5d57173"
+    },
+    "43": {
+      "fp32": "de238bc5e2647fcc2bffc65d9ed07be8434a4f679cea1bfbb6ea0c5627daf9e2",
+      "8_global": "1d64d4c3a5d7820996d6e77ca4bc4c0c080ba2f9b8cd08bed0bc2a7843487b18",
+      "8_layer": "3abae3a6c4c093cb35db88556106edd70fec8e489c9e80b3361e98f74b109548",
+      "4_global": "8d8cd5f71fe0b5cea23c6a686fd2211e2ebc9c70636397af0b0e9d15a68a3ce6",
+      "4_layer": "b55af6969c1eb859d45d6e16c0bf25693a48c14d40431a1dfc972db14c70545e",
+      "2_global": "bb589835c997c7d0fbc6f492e06d688fa3cc0f290ab1ae6448e1a73560f94e3d",
+      "2_layer": "62a72ed4127782d2fbefcb9a71a0fabecba03654ce32f69b5941ea0a28785c78"
+    },
+    "44": {
+      "fp32": "6e9739279cda4b561dc573189a69e9dba7d20662c2884bdee2984a56b339cb54",
+      "8_global": "f040afebcd2e38f6f01a35d5b58f41ec1bb984ee5e74d109b91dab8f9ba34a79",
+      "8_layer": "39ffe58a5ce86b0218e2bef72ea2c05ae2ae75e9c5dc0130835e1e67fcefdf83",
+      "4_global": "54b6c92a27ce4e2e838a5561aff3a6e57b7a91ce70e0d74cc4ebd96ffb5889c4",
+      "4_layer": "fa141e4f7d24d03afb2514fd528f73ed319b0a36364943c15ced279d380acbd9",
+      "2_global": "6cab2d3e76195c76e1bb3229668fb36507a2fec379beb26ddfb21fa3ddd5c093",
+      "2_layer": "522f6c4767768ad1b8b0ff1480e7e1a859cc71ce91cdd8b5bd45014f5c9b7e68"
+    }
+  },
+  "configuration": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "variants": [
+      [
+        8,
+        "global"
+      ],
+      [
+        8,
+        "layer"
+      ],
+      [
+        4,
+        "global"
+      ],
+      [
+        4,
+        "layer"
+      ],
+      [
+        2,
+        "global"
+      ],
+      [
+        2,
+        "layer"
+      ]
+    ],
+    "warmup": 100,
+    "min_batch_ns": 100000000,
+    "max_calls": 16777216,
+    "campaigns": 3,
+    "pairs": 10,
+    "n_inputs": 100
+  },
+  "measurement": "CLOCK_MONOTONIC, dur\u00e9e en ns, temps par inf\u00e9rence en ns",
+  "scope": "Calcul forward C uniquement. Chargement des fichiers, allocations et affichage hors chronom\u00e9trage."
+}
