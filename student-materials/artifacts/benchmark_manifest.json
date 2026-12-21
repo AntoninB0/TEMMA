@@ -1,12 +1,12 @@
 {
-  "git_commit": "0cfad170e92ed9a49f987fe52dfe317fa9127cee",
+  "git_commit": "d8137dac917dfa1783b8f81f9cf3db7217d1a886",
   "os": "Linux-7.0.0-48-generic-x86_64-inconnu-with-glibc2.43",
   "machine": "x86_64",
   "processor": "inconnu",
   "cpu_load": [
-    1.70654296875,
-    1.41162109375,
-    0.98779296875
+    1.474609375,
+    1.29296875,
+    1.0302734375
   ],
   "compiler": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
   "compile_command": [
@@ -17,13 +17,13 @@
     "-Wextra",
     "/home/marjorie/Documents/CY-Tech/ING3/IA embarqu\u00e9e/TEMMA/TEMMA/student-materials/deployment/inference.c",
     "-o",
-    "/tmp/tmp26101sbh/inference",
+    "/tmp/tmpqhz4x42a/inference",
     "-lm"
   ],
   "binary_sha256": "55b181ac9f13950c51aa412ac6f301acf290ca2f30375bc308c0c4d10d734356",
   "data_images_sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
   "data_labels_sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
-  "input_sha256": "d2aff756da9205dcd36c6f23fa6bc7bb119537350bbe101aa5506f0f54a1dd1b",
+  "input_sha256": "25759fbd6ff5af16d11d6b13d958596823c67df5580f863702986097b415ae7b",
   "weights_sha256": {
     "42": {
       "fp32": "aba67dc9fee42e1e8155caa7e1e8f21fa2e08fd93a399f9f101dc2e23b352b01",
@@ -90,7 +90,7 @@
     "max_calls": 16777216,
     "campaigns": 3,
     "pairs": 10,
-    "n_inputs": 100
+    "n_inputs": 10000
   },
   "measurement": "CLOCK_MONOTONIC, dur\u00e9e en ns, temps par inf\u00e9rence en ns",
   "scope": "Calcul forward C uniquement. Chargement des fichiers, allocations et affichage hors chronom\u00e9trage."
